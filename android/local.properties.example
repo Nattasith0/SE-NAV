@@ -1,0 +1,6 @@
+# Copy to local.properties and replace paths/keys on your machine.
+# Java properties require escaping the Windows drive colon.
+sdk.dir=C\:/Android/Sdk
+flutter.sdk=C\:/src/flutter
+MAPS_API_KEY=YOUR_ANDROID_MAPS_API_KEY
+PLACES_API_KEY=YOUR_ANDROID_PLACES_API_KEY

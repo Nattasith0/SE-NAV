@@ -1,0 +1,63 @@
+# Flutter/Dart generated data
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+*.class
+*.log
+*.pyc
+*.swp
+*.iml
+.DS_Store
+.idea/
+.claude/
+.history/
+
+# Machine configuration and credentials
+**/local.properties
+**/key.properties
+**/google-services.json
+config/*.local.json
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+*service-account*.json
+*service_account*.json
+*credentials*.json
+
+# Python environments/caches
+**/.venv/
+**/__pycache__/
+.pytest_cache/
+
+# Android generated files; keep Gradle wrapper files
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/.externalNativeBuild/
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.apk
+*.aab
+app.*.symbols
+app.*.map.json
+
+# Private recordings and academic material
+field_tests/
+docs/report/
+*.mp4
+*.mov
+
+# Retired Unity exports
+android/unityLibrary/
+android/shared/
