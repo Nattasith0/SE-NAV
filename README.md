@@ -11,6 +11,23 @@ preview a walking or driving route, follow live guidance, reroute when off-route
 and finish navigation after arrival. This is an audited source snapshot; local
 credentials, private recordings and academic reports are excluded.
 
+## Screenshots / ภาพหน้าจอ
+
+<p>
+  <img src="screenshots/01-home.jpg" width="250" alt="หน้าแรก">
+  <img src="screenshots/02-search-map.jpg" width="250" alt="ค้นหาสถานที่">
+  <img src="screenshots/03-turn-by-turn-a.jpg" width="250" alt="นำทางทีละเลี้ยว">
+</p>
+
+แผนที่ถูกปิดไว้เพื่อความเป็นส่วนตัว
+
+## My role / บทบาทของฉัน (ทีม 2 คน)
+
+- ออกแบบโหมดนำทางเดินและขับรถ การคำนวณเส้นทางใหม่ ลูกศรซ้อนบนภาพกล้อง และเสียงนำทางภาษาไทย
+- ออกแบบ Backend API ที่มีการป้องกัน
+- ทดสอบแอปและแก้ส่วนที่ทดสอบไม่ผ่าน
+
+
 ## Objectives / วัตถุประสงค์
 
 - รวมการค้นหาจุดหมายและการนำทาง WALK/DRIVE ในหน้าจอที่ใช้งานต่อเนื่องกัน
